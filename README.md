@@ -1,5 +1,7 @@
 # agent-orchestrator
 
+[![CI](https://github.com/Nathan-PA/agent-orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/Nathan-PA/agent-orchestrator/actions/workflows/ci.yml)
+
 Biblioteca Python pequena que demonstra um padrão de orquestração de agentes: **workers** agrupados em **pilares**, um **orquestrador** que executa um plano (sequencial e em paralelo limitado), um cliente de **LLM com fallback e cache**, e um **portão de aprovação humana** antes de qualquer efeito colateral.
 
 Tudo roda offline com um `FakeLLM`. Nenhuma chamada de rede acontece a menos que você defina `ANTHROPIC_API_KEY`.
